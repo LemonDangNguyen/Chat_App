@@ -62,5 +62,4 @@ dependencies {
 
     // Thư viện UI phụ (chưa trong catalog)
     implementation("de.hdodenhof:circleimageview:3.1.0")
-    implementation("com.google.firebase:firebase-messaging-ktx")
 }
